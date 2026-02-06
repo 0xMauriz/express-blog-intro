@@ -2,6 +2,8 @@ const express = require('express')
 const app = express()
 const port = 3000
 
+app.use(express.static('public'))
+
 app.get('/', (req, res) => {
     res.send('<div style="height: 80vw; width: 80vw; background-color: gray;"><h1 style="color: aquamarine;"> Server del mio blog.</h1></div>')
 })
@@ -9,33 +11,33 @@ app.get('/', (req, res) => {
 app.get('/bacheca', (req, res) => {
     const contenutobacheca = [
         {
-            title: "",
-            content: "",
-            image: "",
+            title: "Ciambellone",
+            content: "Dolorem, similique reiciendis! Doloremque rerum voluptate",
+            image: "/images/ciambellone.jpeg",
             tags: ['']
         },
         {
-            title: "nenno",
-            content: "",
-            image: "",
+            title: "Cracker alla barbabietola",
+            content: "Sint maxime laudantium aspernatur facilis. Consequatur, ex.",
+            image: "/images/cracker_barbabietola.jpeg",
             tags: ['']
         },
         {
-            title: "nenno",
-            content: "",
-            image: "",
+            title: "Pane fritto dolce",
+            content: "in quos aliquam magnam esse saepe velit qui quam!",
+            image: "/images/pane_fritto_dolce.jpeg",
             tags: ['']
         },
         {
-            title: "nenno",
-            content: "",
-            image: "",
+            title: "Pasta alla barbabietola",
+            content: "Dolorem, similique reiciendis! Doloremque rerum voluptate",
+            image: "/images/pasta_barbabietola.jpeg",
             tags: ['']
         },
         {
-            title: "nenno",
-            content: "",
-            image: "",
+            title: "Torta paesana",
+            content: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+            image: "/images/torta_paesana.jpeg",
             tags: ['']
         },
     ]
