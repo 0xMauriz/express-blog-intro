@@ -7,7 +7,41 @@ app.get('/', (req, res) => {
 })
 
 app.get('/bacheca', (req, res) => {
-    res.json
+    const contenutobacheca = [
+        {
+            title: "",
+            content: "",
+            image: "",
+            tags: ['']
+        },
+        {
+            title: "nenno",
+            content: "",
+            image: "",
+            tags: ['']
+        },
+        {
+            title: "nenno",
+            content: "",
+            image: "",
+            tags: ['']
+        },
+        {
+            title: "nenno",
+            content: "",
+            image: "",
+            tags: ['']
+        },
+        {
+            title: "nenno",
+            content: "",
+            image: "",
+            tags: ['']
+        },
+    ]
+
+    res.json(contenutobacheca);
+
 })
 
 app.listen(port, () => {
